@@ -1,13 +1,13 @@
 # Hi, I'm Arushi Jha 👋
-
 ### Data Scientist · ML Engineer · AI Engineer
-
 I build intelligent data systems — from multi-agent AI pipelines to large-scale NLP platforms — that turn messy, unstructured data into decisions.
 
 🎓 MS Data Science @ University of Colorado Boulder (GPA 3.9)
 💼 2+ years building production ML & data systems at NielsenIQ and Parlay Finance
 🌐 [Portfolio](https://the-data-alchemist-website.vercel.app/) · [LinkedIn](https://linkedin.com/in/arushi-jha) · 📧 arushijha0307@gmail.com
 🔭 Currently seeking full-time DS / MLE / AI Engineer roles · Open to sponsorship (OPT)
+
+![Profile Views](https://komarev.com/ghpvc/?username=arushijha03&color=blueviolet&style=flat-square&label=Profile+Views)
 
 ---
 
@@ -35,6 +35,17 @@ End-to-end NLP pipeline turning 568K Amazon reviews into structured business ins
 A 3-microservice distributed system on GCP with event-driven transaction processing, micro-saving rules, and spending insights. Private VPC networking across Cloud Run, Pub/Sub, Cloud SQL, and Redis.
 
 `GCP` `Cloud Run` `Pub/Sub` `Cloud SQL` `Redis` `Flask` `React` `TypeScript` `Docker`
+
+🎥 [Demo](https://drive.google.com/file/d/1xqEEBaUzGwO_j6xsHogdX3r4XgxRpLP-/view?pli=1) · 📂 [Code](https://github.com/arushijha03/pigmint_finance)
+
+---
+
+### 🎬 [ReelMetrics — ML Movie Success Prediction](https://github.com/arushijha03/reelMetrics)
+ML pipeline classifying 15,850 movies (1995–2024) into outcome tiers — Failure, Mediocre, Successful — using financial and reception features. XGBoost achieved 98.52% accuracy; benchmarked against SVM variants. Longitudinal EDA surfaces genre trends and streaming-era effects across 3 decades of film data.
+
+`XGBoost` `Scikit-learn` `SVM` `PCA` `TMDb API` `Pandas` `Plotly` `Seaborn`
+
+🌐 [Project Website](https://sites.google.com/view/reel-metrics/introduction) · 📂 [Code](https://github.com/arushijha03/reelMetrics)
 
 ---
 
