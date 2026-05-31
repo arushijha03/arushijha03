@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Arushi Jha 👋
 
-<!--
-**arushijha03/arushijha03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Scientist · ML Engineer · AI Engineer
 
-Here are some ideas to get you started:
+I build intelligent data systems — from multi-agent AI pipelines to large-scale NLP platforms — that turn messy, unstructured data into decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 MS Data Science @ University of Colorado Boulder (GPA 3.9)
+💼 2+ years building production ML & data systems at NielsenIQ and Parlay Finance
+🌐 [Portfolio](https://the-data-alchemist-website.vercel.app/) · [LinkedIn](https://linkedin.com/in/arushi-jha) · 📧 arushijha0307@gmail.com
+🔭 Currently seeking full-time DS / MLE / AI Engineer roles · Open to sponsorship (OPT)
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 [SkillRadar — Multi-Agent GenAI Skill Intelligence](https://github.com/arushijha03/SkillsRadar)
+A 4-agent LangGraph system that predicts which skills will matter 6–12 months ahead — not just what's trending today. Combines live job postings, Pinecone RAG over tech blogs, arXiv papers, and Hacker News signals into a composite Skill Velocity Score.
+
+`LangGraph` `LangChain` `Pinecone` `OpenAI` `FastAPI` `Streamlit` `LangSmith` `RAGAs`
+
+🎥 [Demo](https://www.loom.com/share/9ed0533b7ebc4dbbbfc830597f12d9dc) · 🔗 [Live App](https://skillsradar-hfjwf7ewehabzwyj2sucd3.streamlit.app/) · 📂 [Code](https://github.com/arushijha03/SkillsRadar)
+
+---
+
+### 🔍 [InsightLens — NLP Review Intelligence Pipeline](https://github.com/arushijha03/InsightLens)
+End-to-end NLP pipeline turning 568K Amazon reviews into structured business insights. FAISS semantic search (Precision@10: 0.80), KMeans clustering, and GPT-4o-mini insight generation with an automatic TF-IDF fallback.
+
+`Sentence-Transformers` `FAISS` `scikit-learn` `GPT-4o-mini` `PCA` `KMeans` `Streamlit`
+
+🎥 [Demo](https://www.loom.com/share/5b18dec2235a4f0fa4a551f9eb3f9cb4) · 🔗 [Live App](https://euec5wxonk9zyfm4w2wzht.streamlit.app/) · 📂 [Code](https://github.com/arushijha03/InsightLens)
+
+---
+
+### 💰 [PigMint Finance — Cloud-Native Fintech](https://github.com/arushijha03/pigmint_finance)
+A 3-microservice distributed system on GCP with event-driven transaction processing, micro-saving rules, and spending insights. Private VPC networking across Cloud Run, Pub/Sub, Cloud SQL, and Redis.
+
+`GCP` `Cloud Run` `Pub/Sub` `Cloud SQL` `Redis` `Flask` `React` `TypeScript` `Docker`
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages** — Python · SQL · R · Java
+**GenAI & LLMs** — LangChain · LangGraph · RAG · Pinecone · FAISS · OpenAI · LangSmith · Prompt Engineering
+**ML & Data Science** — Scikit-learn · XGBoost · TensorFlow · PyTorch · PCA · KMeans · SMOTE · NLP
+**Data & Cloud** — GCP · Azure · PostgreSQL · Snowflake · Databricks · Spark · Redis · Docker · FastAPI
+**Visualization** — Tableau · Power BI · Matplotlib · Seaborn · Streamlit
+
+---
+
+## 📊 GitHub Stats
+
+![Arushi's GitHub stats](https://github-readme-stats.vercel.app/api?username=arushijha03&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arushijha03&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 💡 What I'm Focused On
+
+- Building observable, evaluated, production-ready AI systems
+- Multi-agent architectures and RAG at scale
+- The intersection of LLMs, data engineering, and product-facing ML
+
+📫 **Let's connect** — [LinkedIn](https://linkedin.com/in/arushi-jha) · [Portfolio](https://the-data-alchemist-website.vercel.app/) · arushijha0307@gmail.com
